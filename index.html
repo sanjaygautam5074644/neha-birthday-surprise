@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f2">
+  <title>For Neha, with all my love</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="garden" aria-hidden="true">
+    <span>🌷</span><span>🌼</span><span>🌹</span><span>🌸</span><span>🌺</span><span>🌿</span>
+  </div>
+
+  <main>
+    <section class="screen" id="entry-screen" aria-labelledby="entry-title">
+      <div class="gate">
+        <p class="bouquet" aria-hidden="true">💐</p>
+        <p class="eyebrow">A little something, just for you</p>
+        <h1 id="entry-title">For <span>Neha</span></h1>
+        <p class="gate-copy">A tiny birthday garden, a few love notes, and one very important code…</p>
+        <form class="password-form" id="password-form">
+          <label class="eyebrow" for="passcode">Your secret birthday code</label>
+          <input id="passcode" name="passcode" type="password" inputmode="numeric" autocomplete="off" placeholder="••••" maxlength="4" aria-describedby="password-hint password-error" required>
+          <p class="error" id="password-error" role="alert"></p>
+          <button class="primary" type="submit">Unlock your surprise <span aria-hidden="true">♡</span></button>
+        </form>
+        <p class="hint" id="password-hint">Psst… it's the day your birthday party starts 🎂</p>
+      </div>
+    </section>
+
+    <section class="screen" id="surprise-screen" hidden>
+      <div class="experience" id="experience">
+        <header class="hero">
+          <p class="eyebrow">Today is all about you</p>
+          <h2>Happy Birthday,<br><em>Neha!</em></h2>
+          <p class="birthday-line">December 21 · the loveliest day of the year</p>
+          <p class="hero-note handwriting">I hope your day feels as wonderful as you make my life feel.</p>
+          <div class="actions">
+            <button class="primary" id="love-button" type="button">Send me a little love <span aria-hidden="true">♡</span></button>
+            <button class="secondary" id="again-button" type="button">Read my notes again</button>
+          </div>
+          <div class="balloon-field" id="balloon-field" aria-label="Birthday balloons">
+            <button class="balloon" style="--balloon:#dc788d" type="button" aria-label="Pop pink balloon">♡</button>
+            <button class="balloon" style="--balloon:#e8ad66" type="button" aria-label="Pop golden balloon">♡</button>
+            <button class="balloon" style="--balloon:#91a98b" type="button" aria-label="Pop green balloon">♡</button>
+            <button class="balloon" style="--balloon:#b486bb" type="button" aria-label="Pop lilac balloon">♡</button>
+            <button class="balloon" style="--balloon:#d78570" type="button" aria-label="Pop coral balloon">♡</button>
+            <p class="balloon-hint" id="balloon-hint">Tap the balloons to pop them and let the birthday magic out ✨</p>
+          </div>
+        </header>
+
+        <section class="notes" id="love-notes" aria-labelledby="notes-title">
+          <p class="section-label">A few things I want you to know</p>
+          <h2 id="notes-title">Little notes, big love</h2>
+          <div class="note-grid">
+            <article class="note" style="--tilt:-1deg"><p class="handwriting">Your smile is my favourite place to come home to.</p><span>ONE OF A MILLION REASONS</span></article>
+            <article class="note" style="--tilt:1deg"><p class="handwriting">Life got a lot sweeter the day you became part of mine.</p><span>MY LUCKY DAY</span></article>
+            <article class="note" style="--tilt:-.7deg"><p class="handwriting">You make ordinary Tuesdays feel like little celebrations.</p><span>THAT'S YOUR MAGIC</span></article>
+            <article class="note" style="--tilt:.8deg"><p class="handwriting">I'm so proud of the kind, brilliant, wonderful person you are.</p><span>ALWAYS IN YOUR CORNER</span></article>
+            <article class="note" style="--tilt:-.8deg"><p class="handwriting">If I could give you one thing, it would be seeing yourself through my eyes.</p><span>YOU'D SEE HOW AMAZING YOU ARE</span></article>
+            <article class="note" style="--tilt:.7deg"><p class="handwriting">More laughs, more adventures, more us. I can't wait.</p><span>TO ALL OUR TOMORROWS</span></article>
+          </div>
+        </section>
+
+        <footer class="closing">
+          <p class="handwriting">You are loved. So, so much. Happy birthday, my Neha. 💗</p>
+          <small>Made with all my heart, just for you</small>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
